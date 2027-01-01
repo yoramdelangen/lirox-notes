@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.3.0](https://github.com/yoramdelangen/lirox-notes/compare/v0.2.0...v0.3.0) (2026-12-06)
+
+
+### Features
+
+* **ci:** allow manual dispatch to rerun release ([2e8ed1c](https://github.com/yoramdelangen/lirox-notes/commit/2e8ed1c4c239b27454b411e551497cc7254b7b29))
+
 ## [0.2.0](https://github.com/yoramdelangen/lirox-notes/compare/v0.1.1...v0.2.0) (2026-11-19)
 
 
